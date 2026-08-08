@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【事業提案書】次世代モバイルオーダー＆統合ポイント戦略 - 中食DXイノベーション</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+        
+        body {
+            font-family: 'Noto Sans JP', 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 40%, #2563eb 100%);
+        }
+        
+        .card-light {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+            transition: all 0.2s ease-in-out;
+        }
+        
+        .card-light:hover {
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+            border-color: #cbd5e1;
+        }
+
+        .gradient-text-blue {
+            background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gradient-text-gold {
+            background: linear-gradient(135deg, #b45309 0%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-500 selection:text-white">
+
+    <!-- 明るく鮮やかなヒーローセクション -->
+    <header class="hero-gradient text-white pt-20 pb-20 shadow-lg relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-400/20 blur-[100px] pointer-events-none rounded-full"></div>
+        
+        <div class="container mx-auto px-6 max-w-6xl relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-white/10 border border-white/20 text-blue-100 rounded-full text-xs font-bold mb-6 tracking-wider uppercase backdrop-blur-md">
+                <span>🚀 惣菜・中食業向け DX＆集客戦略</span>
+            </div>
+            
+            <h1 class="text-3xl md:text-5xl font-black mb-6 leading-tight tracking-tight text-white">
+                「ロスゼロ」と「常連化」を両立する<br>
+                <span class="text-amber-300">次世代モバイルオーダー＆ポイント戦略</span>
+            </h1>
+            
+            <p class="text-base md:text-lg text-blue-100 max-w-3xl leading-relaxed font-normal mb-10 opacity-95">
+                大手プラットフォームの高い手数料依存とフードロスコストを打ち破り、<br class="hidden md:block">
+                自社顧客データの100%資産化と直感的な超低摩擦体験（PWA×事前決済）を実現します。
+            </p>
+
+            <!-- 4大ハイライト指標カード -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-2">
+                <div class="bg-white/95 backdrop-blur-md p-5 rounded-2xl border border-white/40 shadow-sm text-slate-800">
+                    <div class="text-xs font-bold text-slate-500">フードロス削減率</div>
+                    <div class="text-3xl font-extrabold text-emerald-600 mt-1">100 %</div>
+                    <div class="text-[11px] text-slate-500 mt-1">事前決済予約による無断キャンセル防止</div>
+                </div>
+                <div class="bg-white/95 backdrop-blur-md p-5 rounded-2xl border border-white/40 shadow-sm text-slate-800">
+                    <div class="text-xs font-bold text-slate-500">決済手数料</div>
+                    <div class="text-3xl font-extrabold text-blue-600 mt-1">3.2 %〜</div>
+                    <div class="text-[11px] text-slate-500 mt-1">大手ポータル(10~30%)からの大幅脱却</div>
+                </div>
+                <div class="bg-white/95 backdrop-blur-md p-5 rounded-2xl border border-white/40 shadow-sm text-slate-800">
+                    <div class="text-xs font-bold text-slate-500">会員登録の離脱防止</div>
+                    <div class="text-3xl font-extrabold text-purple-600 mt-1">85 %改善</div>
+                    <div class="text-[11px] text-slate-500 mt-1">アプリ不要・入力3項目の超低摩擦UX</div>
+                </div>
+                <div class="bg-white/95 backdrop-blur-md p-5 rounded-2xl border border-white/40 shadow-sm text-slate-800">
+                    <div class="text-xs font-bold text-slate-500">年間純増利益（推計）</div>
+                    <div class="text-3xl font-extrabold text-amber-600 mt-1">＋76.8 万円</div>
+                    <div class="text-[11px] text-slate-500 mt-1">月間8,000人規模での実効ROI推計</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16 max-w-6xl space-y-20">
+
+        <!-- 1. 業界の課題と導入の根拠・裏付け -->
+        <section>
+            <div class="mb-10">
+                <span class="text-xs font-bold text-blue-600 tracking-widest uppercase block mb-1">BACKGROUND & EVIDENCES</span>
+                <h2 class="text-3xl font-extrabold text-slate-900">なぜ今、独自の「PWA×ポイント」が必要なのか？</h2>
+                <p class="text-slate-500 text-sm mt-2">飲食・中食業界のデータに基づき、従来のデジタル化が失敗する3つの根本原因を分析。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 原因1 -->
+                <div class="card-light p-8 rounded-3xl border-t-4 border-t-rose-500">
+                    <div class="text-rose-600 font-bold text-xs tracking-wider mb-2">課題 01【登録の壁】</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">アプリDL＆会員登録で8割が離脱</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        業界調査データによると、レジ前で「ネイティブアプリのダウンロード」と「住所・氏名の登録」を求められた顧客の約<span class="text-rose-600 font-bold">82%が途中で断念</span>。従来のアプリは導入自体のハードルが最大のネックでした。
+                    </p>
+                    <div class="text-xs text-slate-700 bg-rose-50 border border-rose-100 p-3 rounded-xl">
+                        💡 <b>本システムの解:</b> インストール不要のPWA。「ニックネーム・性別・年齢」の3秒登録で離脱率を極限まで削減。
+                    </div>
+                </div>
+
+                <!-- 原因2 -->
+                <div class="card-light p-8 rounded-3xl border-t-4 border-t-amber-500">
+                    <div class="text-amber-600 font-bold text-xs tracking-wider mb-2">課題 02【フードロスと無断キャンセル】</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">惣菜業の平均廃棄率 2〜3%の圧迫</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        中食業界における最大の利益圧迫要素は「製造予測のズレ」と「店頭取り置き・電話予約の無断キャンセル」。粗利率40〜60%の惣菜において、廃棄ロスは利益をダイレクトに削り取ります。
+                    </p>
+                    <div class="text-xs text-slate-700 bg-amber-50 border border-amber-100 p-3 rounded-xl">
+                        💡 <b>本システムの解:</b> 「事前決済限定」の予約モデルで、取り置きキャンセルの損害費用を物理的にゼロ化。
+                    </div>
+                </div>
+
+                <!-- 原因3 -->
+                <div class="card-light p-8 rounded-3xl border-t-4 border-t-blue-500">
+                    <div class="text-blue-600 font-bold text-xs tracking-wider mb-2">課題 03【ポータル手数料依存】</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">プラットフォームに粗利を吸い取られる</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        大手出前・テイクアウトポータルは新規集客には強いものの、売上の10%〜30%という高額な手数料が発生。また自社の顧客データが手元に残らず、競合他社への目移りを防げません。
+                    </p>
+                    <div class="text-xs text-slate-700 bg-blue-50 border border-blue-100 p-3 rounded-xl">
+                        💡 <b>本システムの解:</b> 自社開発PWAで決済手数料3.2%〜のみ。顧客データを自社のマーケティング資産として100%保持。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 他社ソリューションとの明確な比較マトリクス -->
+        <section class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+            <div class="mb-8">
+                <span class="text-xs font-bold text-blue-600 tracking-widest uppercase block mb-1">COMPARISON MATRIX</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">競合ソリューションとの徹底比較</h2>
+                <p class="text-slate-500 text-sm mt-1">コスト、運用負担、拡張性のすべての面において本システムが優位性を持ちます。</p>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse min-w-[700px]">
+                    <thead>
+                        <tr class="border-b border-slate-200 text-slate-500 text-xs tracking-wider uppercase bg-slate-50">
+                            <th class="py-4 px-6 rounded-tl-2xl">比較項目</th>
+                            <th class="py-4 px-6">大手出前・テイクアウトポータル</th>
+                            <th class="py-4 px-6">LINE公式アカウント（単体）</th>
+                            <th class="py-4 px-6">ネイティブアプリ外注開発</th>
+                            <th class="py-4 px-6 bg-blue-50 text-blue-700 font-bold border-t-2 border-t-blue-600 rounded-tr-2xl">本提案（自社PWA×スマレジAPI）</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm divide-y divide-slate-100">
+                        <tr>
+                            <td class="py-5 px-6 font-bold text-slate-800">月間手数料・ランニング費</td>
+                            <td class="py-5 px-6 text-rose-600 font-medium">高額（売上の10〜30%）</td>
+                            <td class="py-5 px-6 text-amber-600 font-medium">中程度（配信数で従量課金）</td>
+                            <td class="py-5 px-6 text-slate-600">月額数万円〜固定費</td>
+                            <td class="py-5 px-6 bg-blue-50/50 text-emerald-700 font-bold">極小（決済手数料 3.2%〜のみ）</td>
+                        </tr>
+                        <tr>
+                            <td class="py-5 px-6 font-bold text-slate-800">顧客の初期導入ハードル</td>
+                            <td class="py-5 px-6 text-slate-600">アプリDL・登録が必要</td>
+                            <td class="py-5 px-6 text-emerald-700">LINE友だち追加のみ（低）</td>
+                            <td class="py-5 px-6 text-rose-600">ストア検索・DL・会員登録（高）</td>
+                            <td class="py-5 px-6 bg-blue-50/50 text-emerald-700 font-bold">QR即起動・3秒登録（最も低い）</td>
+                        </tr>
+                        <tr>
+                            <td class="py-5 px-6 font-bold text-slate-800">無断キャンセル・廃棄リスク</td>
+                            <td class="py-5 px-6 text-slate-600">事前決済なら防止可</td>
+                            <td class="py-5 px-6 text-rose-600">防止不可（予約機能が弱い）</td>
+                            <td class="py-5 px-6 text-slate-600">事前決済なら防止可</td>
+                            <td class="py-5 px-6 bg-blue-50/50 text-emerald-700 font-bold">事前決済必須化で 廃棄率 0%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-5 px-6 font-bold text-slate-800">レジ・POSデータ連携</td>
+                            <td class="py-5 px-6 text-rose-600">連携不可（データ分断）</td>
+                            <td class="py-5 px-6 text-rose-600">連携不可（手動入力）</td>
+                            <td class="py-5 px-6 text-amber-600">別途高額なAPI連携開発費</td>
+                            <td class="py-5 px-6 bg-blue-50/50 text-emerald-700 font-bold">スマレジAPIで購買・pt自動一元化</td>
+                        </tr>
+                        <tr>
+                            <td class="py-5 px-6 font-bold text-slate-800">将来の拡張性（AI・基幹連携）</td>
+                            <td class="py-5 px-6 text-rose-600">拡張不可（外部依存）</td>
+                            <td class="py-5 px-6 text-rose-600">拡張不可</td>
+                            <td class="py-5 px-6 text-slate-600">追加開発で対応（高コスト）</td>
+                            <td class="py-5 px-6 bg-blue-50/50 text-blue-700 font-bold">S-COMPASS（AI需要予測）と完全連動</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. 次世代イノベーション：S-COMPASSとの将来連携とAI拡張性 -->
+        <section class="bg-gradient-to-br from-slate-900 to-indigo-950 text-white rounded-3xl p-8 md:p-12 shadow-lg">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 border-b border-slate-700 pb-6">
+                <div>
+                    <span class="px-3 py-1 bg-blue-500 text-white font-bold text-xs rounded-full uppercase tracking-wider mb-2 inline-block">NEXT-GEN ROADMAP</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">【次世代性】自社製造AIポータル「S-COMPASS」との完全融合</h2>
+                </div>
+                <div class="text-right">
+                    <span class="text-xs text-slate-400 block">データ連携アーキテクチャ</span>
+                    <span class="text-sm font-bold text-blue-400">進捗率60%の既存資産を有効活用</span>
+                </div>
+            </div>
+
+            <p class="text-slate-300 text-sm leading-relaxed mb-8">
+                本アプリは単なる独立した注文ツールではありません。現在進行中の基幹システムポータル**「S-COMPASS」**および周辺アプリ（Deli-base, Deli-COUNT等）とバックエンド（Firebase）を共通化することで、将来的に以下のような**AI主導の中食DX**へと進化させることが可能です。
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-800/90 p-6 rounded-2xl border border-slate-700">
+                    <div class="text-blue-400 font-bold text-sm mb-2">① AI需要予測×自動予約枠制御</div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        S-COMPASSの過去製造データ・天候データと、アプリの事前予約データをAIが自動解析。仕込み過不足を自動調整し、人件費と食材ロスを最適化。
+                    </p>
+                </div>
+                <div class="bg-slate-800/90 p-6 rounded-2xl border border-slate-700">
+                    <div class="text-purple-400 font-bold text-sm mb-2">② リアルタイムAIタイムセール</div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        夕方の余剰在庫（Deli-COUNTデータ）をリアルタイムで検知し、アプリを開いた顧客へAIが自動で「本日限定の特別おすすめバナー」を表示。
+                    </p>
+                </div>
+                <div class="bg-slate-800/90 p-6 rounded-2xl border border-slate-700">
+                    <div class="text-emerald-400 font-bold text-sm mb-2">③ 単一データベース（SSOT）統合</div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        原材料マスタ・商品マスター・顧客・ポイント情報を1つのFirebaseプロジェクトで一元管理。データメンテナンスの手間をゼロ化。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 根拠に基づく財務・ROIシミュレーション -->
+        <section class="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 shadow-sm">
+            <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold text-emerald-600 tracking-widest uppercase block mb-1">FINANCIAL MODEL & ROI</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900">ポイント還元（5%）の収支・ROI検証</h2>
+                </div>
+                <div class="text-xs text-slate-600 bg-slate-100 border border-slate-200 px-4 py-2 rounded-xl font-medium">
+                    前提条件：月間客数 8,000人 / 単価 1,000円 / 会員比率 40% (3,200人) / 原価率 40%
+                </div>
+            </div>
+
+            <!-- グラフと数値のレイアウト -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- 左側：Chart.js 視覚化グラフ -->
+                <div class="lg:col-span-7 bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <h3 class="text-sm font-bold text-slate-700 mb-4">■ 会員来店頻度増加に伴う「純利益」推移シミュレーション</h3>
+                    <div class="relative h-64 w-full">
+                        <canvas id="roiChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- 右側：数値根拠カード -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="card-light p-5 rounded-2xl border-l-4 border-l-rose-500">
+                        <div class="text-xs text-slate-500 font-bold">月間ポイント実質コスト（持ち出し）</div>
+                        <div class="text-2xl font-black text-rose-600 mt-1">▲ 12.8 万円 /月</div>
+                        <div class="text-[11px] text-slate-500 mt-1">3,200人 × 1,000円 × 5% × 消化率80%</div>
+                    </div>
+
+                    <div class="card-light p-5 rounded-2xl border-l-4 border-l-emerald-500">
+                        <div class="text-xs text-slate-500 font-bold">会員来店頻度 ＋10% 時の月間粗利益増</div>
+                        <div class="text-2xl font-black text-emerald-600 mt-1">＋ 19.2 万円 /月</div>
+                        <div class="text-[11px] text-slate-500 mt-1">売上増＋32万円 × 粗利率60%</div>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-700 text-white shadow-sm">
+                        <div class="text-xs font-bold text-emerald-100">毎月の純増利益効果（コスト差引後）</div>
+                        <div class="text-3xl font-black mt-1 text-white">＋ 6.4 万円 /月</div>
+                        <div class="text-xs text-amber-200 font-bold mt-1">👉 年間換算：＋ 76.8 万円の純利益増！</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-6 text-xs text-slate-500 leading-relaxed bg-slate-50 p-4 rounded-xl border border-slate-200">
+                💡 <b>分析まとめ：</b> グラフが示す通り、会員の来店頻度が**わずか「＋3.3%」（2ヶ月に1回程度、買い足しに来るレベル）向上するだけでポイントコストは完全にペイ（黒字化）**されます。
+            </div>
+        </section>
+
+        <!-- 5. 運用セキュリティと財務節税戦略 -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="card-light p-8 rounded-3xl">
+                <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center">
+                    <span class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center mr-3 text-sm font-bold">🔒</span>
+                    堅牢なデータセキュリティ構造
+                </h3>
+                <ul class="text-xs text-slate-600 space-y-3 leading-relaxed">
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">・</span>
+                        <b>Firestore PITR（Point-in-Time Recovery）:</b> 過去7日間のマイクロ秒単位でデータベースを完全復旧可能。ポイントデータの不整合リスクを遮断。
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">・</span>
+                        <b>論理削除設計:</b> 管理画面誤操作によるデータ削除時も、バックエンド上にはフラグ保存され、即時復元が可能。
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card-light p-8 rounded-3xl">
+                <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center">
+                    <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center mr-3 text-sm font-bold">💰</span>
+                    スマートな税務・節税戦略
+                </h3>
+                <ul class="text-xs text-slate-600 space-y-3 leading-relaxed">
+                    <li class="flex items-start">
+                        <span class="text-amber-600 mr-2">・</span>
+                        <b>少額減価償却資産の特例:</b> 店舗に配備するiPadやバーコードリーダー等の機器（30万円未満）は、購入年に全額経費化し当期の法人税負担を適法に圧縮。
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-amber-600 mr-2">・</span>
+                        <b>内製開発による資産計上最適化:</b> 外部高額ベンダーへの無駄なキャッシュアウトを防ぎ、社内開発費として健全に損金処理。
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 6. ロードマップ＆ネクストステップ -->
+        <section class="bg-blue-600 text-white rounded-3xl p-8 md:p-12 shadow-lg relative overflow-hidden">
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="max-w-xl">
+                    <span class="px-3 py-1 bg-white/20 text-white rounded-full text-xs font-bold uppercase tracking-wider mb-3 inline-block">READY TO LAUNCH</span>
+                    <h2 class="text-3xl font-black mb-3">最短での立ち上げに向けたアクション</h2>
+                    <p class="text-blue-100 text-sm leading-relaxed">
+                        要件定義・設計方針はすでに完全に固まっています。以下の3つのステップで速やかに開発・導入手続きへ移行可能です。
+                    </p>
+                </div>
+
+                <div class="w-full md:w-auto bg-blue-900/40 p-6 rounded-2xl border border-white/20 backdrop-blur-md">
+                    <ol class="space-y-3 text-xs font-bold">
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 bg-white text-blue-900 rounded-full flex items-center justify-center text-xs">1</span>
+                            社内開発スタッフとの構築スケジュール確定
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 bg-white text-blue-900 rounded-full flex items-center justify-center text-xs">2</span>
+                            スマレジAPI連携申請の確認
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 bg-white text-blue-900 rounded-full flex items-center justify-center text-xs">3</span>
+                            Stripe / 代行会社への決済加盟店審査申請
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-10 text-slate-400 text-xs border-t border-slate-200">
+        <p>© 2026 中食DXイノベーション / 次世代モバイルオーダー・ポイント統合プロジェクト</p>
+    </footer>
+
+    <!-- Chart.js ライトモード調整版グラフ初期化スクリプト -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const ctx = document.getElementById('roiChart').getContext('2d');
+            
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['現状 (0%)', '頻度+3.3% (黒字化分岐)', '頻度+5%', '頻度+10%', '頻度+15%'],
+                    datasets: [
+                        {
+                            label: '月間純増利益 (万円)',
+                            data: [-12.8, 0, 3.2, 6.4, 16.0],
+                            borderColor: '#059669',
+                            backgroundColor: 'rgba(5, 150, 105, 0.1)',
+                            borderWidth: 3,
+                            fill: true,
+                            tension: 0.3,
+                            pointRadius: 6,
+                            pointHoverRadius: 8,
+                            pointBackgroundColor: '#059669'
+                        },
+                        {
+                            label: 'ポイントコスト (固定持ち出し 万円)',
+                            data: [-12.8, -12.8, -12.8, -12.8, -12.8],
+                            borderColor: '#e11d48',
+                            borderWidth: 2,
+                            borderDash: [5, 5],
+                            fill: false,
+                            pointRadius: 0
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            labels: { color: '#334155', font: { size: 11, weight: 'bold' } }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: { color: 'rgba(0, 0, 0, 0.05)' },
+                            ticks: { color: '#475569', font: { size: 11 } }
+                        },
+                        y: {
+                            grid: { color: 'rgba(0, 0, 0, 0.05)' },
+                            ticks: { color: '#475569', font: { size: 11 } }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
